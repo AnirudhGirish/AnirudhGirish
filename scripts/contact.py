@@ -13,7 +13,7 @@ THEMES = {
     "dark": dict(ink="#f0f6fc", rule="#3d444d", fill="#151b23", accent="#ff7a45"),
 }
 MONO = "'JetBrains Mono','SFMono-Regular',Menlo,Consolas,monospace"
-H, CHAR = 36, 8.45          # pill height; approximate width of one 14px monospace character
+H, CHAR = 36, 7.85          # pill height; approximate width of one 13px monospace character
 PAD = 9                     # empty space under the pill, so the gap below the row matches the other section gaps
 
 ICONS = {
@@ -42,12 +42,12 @@ LINKS = [  # key, icon, text shown, accessible name
 
 def pill(icon: str, text: str, name: str, theme: str) -> str:
     c = THEMES[theme]
-    w = round(14 + 18 + 10 + len(text) * CHAR + 16)
+    w = round(12 + 18 + 9 + len(text) * CHAR + 14)
     return (f'<svg xmlns="http://www.w3.org/2000/svg" width="{w}" height="{H + PAD}" viewBox="0 0 {w} {H + PAD}" role="img" aria-label="{name}: {text}">'
             f'<title>{name}: {text}</title>'
             f'<rect x=".75" y=".75" width="{w - 1.5}" height="{H - 1.5}" rx="{H / 2 - 1}" fill="{c["fill"]}" stroke="{c["rule"]}" stroke-width="1.5"/>'
-            f'<g transform="translate(14 9)">{ICONS[icon](c["accent"])}</g>'
-            f'<text x="42" y="23" font-family="{MONO}" font-size="14" fill="{c["ink"]}">{text}</text></svg>\n')
+            f'<g transform="translate(12 9)">{ICONS[icon](c["accent"])}</g>'
+            f'<text x="39" y="23" font-family="{MONO}" font-size="13" fill="{c["ink"]}">{text}</text></svg>\n')
 
 
 if __name__ == "__main__":
