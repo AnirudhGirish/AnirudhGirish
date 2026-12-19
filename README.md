@@ -4,7 +4,7 @@
 </picture>
 
 <p>
-  <a href="https://www.anirudhgirish.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-web-dark.svg"><img src="assets/contact-web-light.svg" height="45" alt="Website: anirudhgirish.com"></picture></a>
+  <a href="https://anirudhgirish.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-web-dark.svg"><img src="assets/contact-web-light.svg" height="45" alt="Website: anirudhgirish.com"></picture></a>
   <a href="https://www.linkedin.com/in/anirudhgirish08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-linkedin-dark.svg"><img src="assets/contact-linkedin-light.svg" height="45" alt="LinkedIn: in/anirudhgirish08"></picture></a>
   <a href="mailto:anirudhgirish08@gmail.com"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-email-dark.svg"><img src="assets/contact-email-light.svg" height="45" alt="Email: anirudhgirish08@gmail.com"></picture></a>
   <a href="https://x.com/AnirudhGirish08"><picture><source media="(prefers-color-scheme: dark)" srcset="assets/contact-x-dark.svg"><img src="assets/contact-x-light.svg" height="45" alt="X: @AnirudhGirish08"></picture></a>
